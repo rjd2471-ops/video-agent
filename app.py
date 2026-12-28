@@ -283,6 +283,19 @@ with st.sidebar:
         "YouTube URL or file path",
         placeholder="https://youtube.com/watch?v=... or C:\\videos\\meeting.mp4",
     )
+    uploaded = st.file_uploader(
+    "Or upload a video or audio file",
+    type=["mp4", "mp3", "wav", "m4a"],
+    )
+    if uploaded:
+        # Save the upload so the audio processor can read it from a path.
+        import os
+        import tempfile
+
+        folder = tempfile.mkdtemp()
+        source = os.path.join(folder, "upload" + os.path.splitext(uploaded.name)[1].lower())
+        with open(source, "wb") as file:
+            file.write(uploaded.getbuffer())
     run_btn = st.button("⚡  Analyse", use_container_width=True)
 
     if st.session_state.result:
