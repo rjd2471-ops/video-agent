@@ -10,3 +10,4 @@ openai-whisper
 yt-dlp
 pydub
 langchain-google-genai
+audioop-lts; python_version >= "3.13"
