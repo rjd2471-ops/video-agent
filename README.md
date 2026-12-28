@@ -2,7 +2,7 @@
 
 Paste a YouTube link or a file path, get a transcript and summary, then ask questions about the video.
 
-![App screenshot](assets/screenshot.png)
+![App screenshot](assets/screenshot.webp)
 
 ## What it does
 - Creates a title, transcript and summary
