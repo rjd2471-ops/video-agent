@@ -32,3 +32,4 @@ Add `GOOGLE_API_KEY=your_key` to a `.env` file.
 
 ## Limitations
 Processing can take a few minutes, and transcripts and answers may contain mistakes.
+YouTube may block downloads on the hosted version. Upload a file instead, or run the app locally.
