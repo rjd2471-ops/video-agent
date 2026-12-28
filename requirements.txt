@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+langchain
+langchain-core
+langchain-text-splitters
+langchain-community
+langchain-chroma
+sentence-transformers
+openai-whisper
+yt-dlp
+pydub
+langchain-google-genai
